@@ -1,178 +1,166 @@
 <div align="center">
   <br />
-    <a href="https://youtu.be/gu4pafNCXng" target="_blank">
-      <img src="public/readme/hero.webp" alt="Project Banner">
-    </a>
+  <img src="public/images/hero-dashboard-dark.png" alt="EquityWars Dashboard Preview" width="100%" />
+  <br />
   <br />
 
   <div>
-    <img src="https://img.shields.io/badge/-Next.js-black?style=for-the-badge&logoColor=white&logo=next.js&color=black"/>
-    <img src="https://img.shields.io/badge/-Better Auth-black?style=for-the-badge&logoColor=white&logo=betterauth&color=black"/>
-<img src="https://img.shields.io/badge/-Shadcn-black?style=for-the-badge&logoColor=white&logo=shadcnui&color=black"/>
-<img src="https://img.shields.io/badge/-Inngest-black?style=for-the-badge&logoColor=white&logo=inngest&color=black"/><br/>
-
-<img src="https://img.shields.io/badge/-MongoDB-black?style=for-the-badge&logoColor=white&logo=mongodb&color=00A35C"/>
-<img src="https://img.shields.io/badge/-CodeRabbit-black?style=for-the-badge&logoColor=white&logo=coderabbit&color=9146FF"/>
-<img src="https://img.shields.io/badge/-TailwindCSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=38B2AC"/>
-<img src="https://img.shields.io/badge/-TypeScript-black?style=for-the-badge&logoColor=white&logo=typescript&color=3178C6"/>
-
+    <img src="https://img.shields.io/badge/Next.js-15.5-black?style=for-the-badge&logo=next.js&logoColor=white"/>
+    <img src="https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white"/>
+    <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+    <img src="https://img.shields.io/badge/TailwindCSS-v4-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+    <img src="https://img.shields.io/badge/MongoDB-Mongoose-00A35C?style=for-the-badge&logo=mongodb&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Better%20Auth-OAuth%202.0-111827?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Google%20Gemini-AI%20Insights-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
   </div>
 
-  <h3 align="center">Stock Market App — Alerts, Charts, AI Insights</h3>
+  <h1 align="center">EquityWars — AI-Powered Stock Market Analytics & Paper Trading Platform</h1>
 
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://youtu.be/gu4pafNCXng" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
+  <p align="center">
+    A full-stack NSE/BSE stock market analytics, real-time price alerts, Gemini AI research insights, and risk-free paper trading platform built with Next.js 15, MongoDB, BetterAuth, and Lightweight Charts.
+  </p>
 </div>
 
-## 📋 <a name="table">Table of Contents</a>
+---
+
+## 📋 Table of Contents
 
 1. ✨ [Introduction](#introduction)
 2. ⚙️ [Tech Stack](#tech-stack)
 3. 🔋 [Features](#features)
-4. 🤸 [Quick Start](#quick-start)
-5. 🔗 [Assets](#links)
-6. 🚀 [More](#more)
+4. 🔐 [Authentication & Security](#authentication--security)
+5. 🤸 [Quick Start](#quick-start)
+6. 🧪 [Testing](#testing)
+7. 🚀 [Deployment (Vercel)](#deployment)
 
-## 🚨 Tutorial
-
-This repository contains the code corresponding to an in-depth tutorial available on our YouTube channel, <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a>.
-
-If you prefer visual learning, this is the perfect resource for you. Follow our tutorial to learn how to build projects like these step-by-step in a beginner-friendly manner!
-
-<a href="https://youtu.be/gu4pafNCXng" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/1736fca5-a031-4854-8c09-bc110e3bc16d" /></a>
+---
 
 ## <a name="introduction">✨ Introduction</a>
 
-AI-powered modern stock market app built with Next.js, Shadcn, Better Auth, and Inngest! Track real-time prices, set personalized alerts, explore company insights, and manage watchlists. The admin dashboard allows managing stocks, publishing news, and monitoring user activity, while event-driven workflows power automated alerts, AI-driven daily digests, earnings notifications, and sentiment analysis—perfect for devs who want a dynamic, real-time financial platform.
+**EquityWars** unifies stock discovery, interactive multi-timeframe candlestick charting, real-time price alerts, Gemini AI-powered market insights, and simulated paper trading inside a responsive Light/Dark mode workspace.
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
+- **Live Market Overview**: Track NIFTY 50, SENSEX, BANK NIFTY, NIFTY IT, sectoral indices, top gainers/losers, and market breadth.
+- **Risk-Free Paper Trading**: Practice trading NSE/BSE equities with ₹50,000 virtual INR capital, Market/Limit/Stop-Loss orders, realistic simulated brokerage & tax charges, positions, ledger history, and performance analytics.
+- **AI Market Insights & Digest**: Generate structured sentiment, bullish/bearish signals, risk analysis, and key takeaways for any stock or the broad market, plus email daily AI insights directly to your inbox.
 
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
+---
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
-- **[Better Auth](https://www.better-auth.com/)** is a framework-agnostic authentication and authorization library for TypeScript. It provides built-in support for email/password login, social sign-on (Google, GitHub, Apple, and more), and multi-factor authentication, simplifying user authentication and account management.
+- **Framework**: [Next.js 15.5](https://nextjs.org/) (App Router, Server Components, Server Actions, Turbopack), [React 19](https://react.dev/), [TypeScript 5](https://www.typescriptlang.org/)
+- **Styling & UI**: [Tailwind CSS v4](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/), [Lucide Icons](https://lucide.dev/), `cmdk`, `sonner`, `next-themes` (Light & Dark mode)
+- **Charts**: [TradingView Lightweight Charts](https://www.tradingview.github.io/lightweight-charts/) + custom SVG sparklines
+- **Database & Storage**: [MongoDB](https://www.mongodb.com/) with [Mongoose 8](https://mongoosejs.com/) + MongoDB GridFS (profile avatar storage)
+- **Authentication**: [BetterAuth](https://www.better-auth.com/) (Email/Password, Google OAuth, GitHub OAuth, Password Reset)
+- **AI & Workflows**: [Google Gemini API](https://ai.google.dev/), [Inngest](https://www.inngest.com/)
+- **Market Data & Email**: [Finnhub API](https://finnhub.io/), unified NSE/BSE market data layer, [Nodemailer](https://nodemailer.com/)
 
-- **[CodeRabbit](https://jsm.dev/stocks-coderabbit)** is an AI-powered code review assistant that integrates with GitHub. It helps developers catch bugs, enforce best practices, and maintain consistent code quality across pull requests, reducing manual review effort and speeding up the development workflow.
-
-
-- **[Finnhub](https://finnhub.io/)** is a real-time financial data API that provides stock, forex, and cryptocurrency market data. It offers developers access to fundamental data, economic indicators, and news, making it useful for building trading apps, dashboards, and financial analysis tools.
-
-- **[Inngest](https://jsm.dev/stocks-inngest)** is a platform for event-driven workflows and background jobs. It allows developers to build reliable, scalable automated processes such as real-time alerts, notifications, and AI-powered workflows.
-
-- **[MongoDB](https://www.mongodb.com/)** is a flexible, high-performance NoSQL database. It stores data in JSON-like documents, supports dynamic schemas, and provides robust features for scalability, replication, and querying.
-
-- **[Nodemailer](https://nodemailer.com/)** is a Node.js library for sending emails easily. It supports various transport methods such as SMTP, OAuth2, and third-party services, making it a reliable tool for handling transactional emails, notifications, and contact forms in applications.
-
-- **[Next.js](https://nextjs.org/docs)** is a powerful React framework for building full-stack web applications. It provides server-side rendering, static site generation, and API routes, allowing developers to create optimized and scalable apps quickly.
-
-- **[Shadcn](https://ui.shadcn.com/docs)** is an open-source library of fully customizable, accessible React components. It helps teams rapidly build consistent, visually appealing UIs while allowing full control over design and layout.
-
-- **[TailwindCSS](https://tailwindcss.com/)** is a utility-first CSS framework that allows developers to build custom, responsive designs quickly without leaving their HTML. It provides pre-defined classes for layout, typography, colors, and more.
-
-- **[TypeScript](https://www.typescriptlang.org/)** is a statically typed superset of JavaScript that improves code quality, tooling, and error detection. It is ideal for building large-scale applications and enhances maintainability.
+---
 
 ## <a name="features">🔋 Features</a>
 
-👉 **Stock Dashboard**: Track real-time stock prices with interactive line and candlestick charts, including historical data, and filter stocks by industry, performance, or market cap.
+- **📊 Market Dashboard**: Real-time index tracking, sectoral performance strip, watchlist summary, market breadth, and top movers.
+- **📈 Interactive Stock Charts**: Multi-timeframe candlestick terminal with technical indicators, drawing tools, and chart-level alerts.
+- **⭐ Custom Watchlists**: Organize stocks into watchlists with live prices, 1D change, sparklines, market cap, and 52-week performance bars.
+- **🔔 Smart Price Alerts & Notifications**: Set `Once` or `Every time` target price alerts with live polling, email notifications, and an in-app notification center.
+- **✨ Gemini AI Market Insights**: On-demand structured research (Summary & Sentiment, Bullish Signals, Bearish Headwinds, Risk Analysis, Market Movements, Key Takeaways) + **Email AI News Digest**.
+- **💼 Virtual Paper Trading**: Place Market, Limit, and Stop-Loss orders with ₹50,000 virtual capital, concurrent SELL race protection, cash reservation, P&L tracking, and account reset.
+- **📱 Fully Responsive + Light/Dark Mode**: Tailored mobile & desktop layouts across the landing page, auth screens, dashboard, watchlist, alerts, and paper trading.
 
-👉 **Powerful Search**: Quickly find the best stocks with an intelligent search system that helps you navigate through Signalist.
+---
 
-👉 **Watchlist & Alerts**: Create a personalized watchlist, set alert thresholds for price changes or volume spikes, and receive instant email notifications to stay on top of the market.
+## <a name="authentication--security">🔐 Authentication & Security</a>
 
-👉 **Company Insights**: Explore detailed financial data such as PE ratio, EPS, revenue, recent news, filings, analyst ratings, and sentiment scores for informed decision-making.
+- **Email & Password**, **Google OAuth**, and **GitHub OAuth** via BetterAuth (`app/api/auth/[...all]`)
+- Server-side session guards (`app/(root)/layout.tsx`) and strict `userId` scoping across API routes & Server Actions
+- Sliding-window `429 Too Many Requests` rate limiting on order placement, contact, support, and quote endpoints
+- Binary file signature validation + 5 MB limit for profile avatar uploads
 
-👉 **Real-Time Workflows**: Powered by **Inngest**, automate event-driven processes like price updates, alert scheduling, automated reporting, and AI-driven insights.
-
-👉 **AI-Powered Alerts & Summaries**: Generate personalized market summaries, daily digests, and earnings report notifications, helping users track performance and make data-driven decisions.
-
-👉 **Customizable Notifications**: Fine-tune alerts and notifications based on user watchlists and preferences for a highly personalized experience.
-
-👉 **Analytics & Insights**: Gain insights into user behavior, stock trends, and engagement metrics, enabling smarter business and trading decisions.
-
-And many more, including code architecture and reusability.
+---
 
 ## <a name="quick-start">🤸 Quick Start</a>
 
-Follow these steps to set up the project locally on your machine.
-
-**Prerequisites**
-
-Make sure you have the following installed on your machine:
+### Prerequisites
 
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/en)
-- [npm](https://www.npmjs.com/) (Node Package Manager)
+- [Node.js 20+](https://nodejs.org/) & `npm`
+- [MongoDB Atlas](https://www.mongodb.com/atlas) cluster
 
-**Cloning the Repository**
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/adrianhajdin/signalist_stock-tracker-app.git
-cd signalist_stock-tracker-app
+git clone https://github.com/CodeByAkib/EquityWars-AI-Powered-Stock-Market-Analytics-and-Paper-Trading-Platform.git
+cd EquityWars-AI-Powered-Stock-Market-Analytics-and-Paper-Trading-Platform
 ```
 
-**Installation**
-
-Install the project dependencies using npm:
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-**Set Up Environment Variables**
+### 3. Configure Environment Variables
 
-Create a new file named `.env` in the root of your project and add the following content:
+Create a `.env` file in the root directory:
 
 ```env
-NODE_ENV='development'
-NEXT_PUBLIC_BASE_URL=http://localhost:3000
-
-# FINNHUB
-NEXT_PUBLIC_NEXT_PUBLIC_FINNHUB_API_KEY=
-FINNHUB_BASE_URL=https://finnhub.io/api/v1
-
-# MONGODB
+# DATABASE
 MONGODB_URI=
 
 # BETTER AUTH
 BETTER_AUTH_SECRET=
 BETTER_AUTH_URL=http://localhost:3000
 
-# GEMINI
+# OAUTH (GOOGLE & GITHUB)
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+
+# MARKET DATA (FINNHUB)
+FINNHUB_API_KEY=
+NEXT_PUBLIC_FINNHUB_API_KEY=
+
+# GOOGLE GEMINI AI
 GEMINI_API_KEY=
 
-#NODEMAILER
+# EMAIL (NODEMAILER)
 NODEMAILER_EMAIL=
 NODEMAILER_PASSWORD=
+
+# INNGEST (OPTIONAL FOR BACKGROUND JOBS)
+INNGEST_EVENT_KEY=
+INNGEST_SIGNING_KEY=
 ```
 
-Replace the placeholder values with your real credentials. You can get these by signing up at: [**MongoDB**](https://www.mongodb.com/products/platform/atlas-database), [**Gemini**](https://aistudio.google.com/prompts/new_chat?utm_source=chatgpt.com), [**Inngest**](https://jsm.dev/stocks-inggest), [**Finnhub**](https://finnhub.io).
-
-**Running the Project**
+### 4. Run Locally
 
 ```bash
 npm run dev
-npx inngest-cli@latest dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the project.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## <a name="links">🔗 Assets</a>
+---
 
-Assets and snippets used in the project can be found in the **[video kit](https://jsm.dev/stocks-kit)**.
+## <a name="testing">🧪 Testing & Verification</a>
 
-<a href="https://jsm.dev/stocks-kit" target="_blank">
-  <img src="public/readme/videokit.webp" alt="Video Kit Banner">
-</a>
+```bash
+# TypeScript check
+npx tsc --noEmit
 
-## <a name="more">🚀 More</a>
+# Paper trading unit & MongoDB integration tests (10 tests)
+npm run test:paper
 
-**Advance your skills with Next.js Pro Course**
+# Production build
+npm run build
+```
 
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning adventure. They're packed with
-detailed explanations, cool features, and exercises to boost your skills. Give it a go!
+---
 
-<a href="https://jsm.dev/stocks-jsmpro" target="_blank">
-  <img src="public/readme/jsmpro.webp" alt="Project Banner">
-</a>
+## <a name="deployment">🚀 Deployment (Vercel)</a>
+
+1. Push the repository to GitHub.
+2. Import the repository in [Vercel](https://vercel.com/).
+3. Add all `.env` variables in **Project Settings → Environment Variables**, setting `BETTER_AUTH_URL` to your live `https://...vercel.app` URL.
+4. Update your **Google** (`/api/auth/callback/google`) and **GitHub** (`/api/auth/callback/github`) OAuth redirect URIs to use your live Vercel URL, and allow `0.0.0.0/0` in MongoDB Atlas Network Access.
