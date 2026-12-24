@@ -1,0 +1,43 @@
+<svg width="176" height="40" viewBox="0 0 176 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ewArrowGrad" x1="2" y1="31" x2="39" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="55%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="ewGreenCandle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="ewBlueCandle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Candlestick (Green top / Blue bottom) -->
+  <rect x="9.5" y="10" width="2" height="4" rx="1" fill="#10B981" />
+  <rect x="7" y="13.5" width="7" height="10" rx="1" fill="url(#ewGreenCandle)" />
+  <rect x="7" y="25.5" width="7" height="6.5" rx="1" fill="url(#ewBlueCandle)" />
+  <rect x="9.5" y="32" width="2" height="3" rx="1" fill="#2563EB" />
+
+  <!-- Middle Candlestick (Blue) -->
+  <rect x="19" y="6" width="2" height="4" rx="1" fill="#3B82F6" />
+  <rect x="16.5" y="9.5" width="7" height="16" rx="1" fill="url(#ewBlueCandle)" />
+
+  <!-- Right Candlestick (Green) -->
+  <rect x="28.5" y="2" width="2" height="4.5" rx="1" fill="#10B981" />
+  <rect x="26" y="6" width="7" height="16" rx="1" fill="url(#ewGreenCandle)" />
+
+  <!-- Base Accent Chevrons -->
+  <path d="M16.5 29.5L20 33L23.5 29.5V33L20 36.5L16.5 33V29.5Z" fill="#1E293B" />
+  <path d="M26 26.5L33 20.5V25.5L26 31.5V26.5Z" fill="#1E293B" />
+
+  <!-- Sweeping Upward Arrow -->
+  <path d="M3 31.5L13.5 21.5L19.5 26.5L32.5 14L30 12L39.5 9.5L36.8 18.5L34.6 16.4L19.6 30.8L13.4 25.5L3 31.5Z" fill="url(#ewArrowGrad)" />
+
+  <!-- Wordmark: EquityWars -->
+  <text x="46" y="27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.4">
+    <tspan fill="#F8FAFC">Equity</tspan><tspan fill="#3B82F6">Wars</tspan>
+  </text>
+</svg>
